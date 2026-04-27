@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="estilos.css">
+
+<body>
+    <h1>¡Comienza Ahora!</h1>
+    <nav class="navbar">
+
+    <a class="navbar-logo" href="index.html">
+      <span class="navbar-logo-dot"></span>
+      MiSitio
+    </a>
+
+    <div class="navbar-links">
+      <a href="index.html" class="active">Inicio</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="tabla.html">Ritmos de salón</a>
+    </div>
+
+    <button class="navbar-cta">Contactar</button>
+
+  </nav>
+    <p> A continuacion vamos a conocer algunos de los ritmos de salón más populares:</p>
+    <table>
+        <caption>Ritmos de salón</caption>
+        <thead>
+            <tr class="titrulo_tabla">
+                <th>Ritmo</th>
+                <th>Estilo</th>
+                <th>Tiempo sugerido</th>
+                <th>Caracteristicas</th>
+                <th>Foto</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr style="text-align: center;">
+                <td>Mambo</td>
+                <td>Tropical</td>
+                <td>Rápido</td>
+                <td>Muy similar a la salsa pero con un énfasis fuerte en el tiempo 2 ("On 2").</td>
+                <td><img src="taller/imagen/mambo-cubano.jpg" width="200" height="100" alt="Mambo Cubano"></td>
+            </tr>
+            <tr style="text-align: center;">
+                <td>Cha Cha-cha-chá</td>
+                <td>Tropical</td>
+                <td>Moderado</td>
+                <td>Famoso por su paso triple (chachachá) que ocupa los tiempos 4 y 1.</td>
+                <td style="text-align: center; vertical-align: middle;"><img src="taller/imagen/chachacha.png"
+                        width="150" height="100" alt="Cha Cha-Chá"></td>
+            </tr>
+            <tr style="text-align: center;">
+                <td>Kizomba</td>
+                <td>Angoleño</td>
+                <td>Lento</td>
+                <td>Muy sensual, con una conexión de torso muy cercana y pasos pausados.</td>
+                <td><img src="taller/imagen/kizomba.jpg" width="200" height="100" alt="Kizomba"></td>
+            </tr>
+            <tr style="text-align: center;">
+                <td>Rock and Roll / Swing</td>
+                <td>Salón</td>
+                <td>Rapido</td>
+                <td>Basado en rebotes y giros constantes; requiere mucha energía física.</td>
+                <td><img src="taller/imagen/rock-and-roll.jpg" width="200" height="100" alt="Rock and Roll / Swing">
+                </td>
+            </tr>
+            <tr style="text-align: center;">
+                <td>Vallenato</td>
+                <td>Tropical</td>
+                <td>Variable</td>
+                <td>En su versión "paseo" es muy bailable, con un ritmo marcado por la guacharaca y la caja.</td>
+                <td><img src="taller/imagen/vallenato.jpg" width="200" height="100" alt="Vallenato"></td>
+            </tr>
+        </tbody>
+    </table>
+    <section>
+
+        <form action="" method="">
+            <fieldset>
+                <legend>Formulario de Registro</legend>
+                <h2>Registra tu interés</h2>
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+                <br>
+                <label for="foto">Foto</label>
+                <input type="file" id="foto" name="foto" required>
+                <br>
+                <label for="ritmo">Ritmos</label>
+                <select name="ritmo" id="ritmo" required>
+                    <option value="">--SELECCIONE--</option>
+                    <option value="1">Mambo</option>
+                    <option value="2">Cha Cha-Chá</option>
+                    <option value="3">Kizomba</option>
+                    <option value="4">Rock and Roll / Swing</option>
+                    <option value="5">Vallenato</option>
+                </select>
+                <br>
+                <label for="genero">Género</label>
+                <input type="radio" id="masculino" name="genero" value="masculino">
+                <label for="masculino">Masculino</label>
+                <input type="radio" id="femenino" name="genero" value="femenino">
+                <label for="femenino">Femenino</label>
+                <br>
+                <label for="horario">Horario</label>
+                Lunes-Viernes <input type="checkbox" id="semanahorario" name="horario">
+                Sabado-Domingo <input type="checkbox" id="findehorario" name="horario">
+                <br>
+                <label for="correo">Correo</label>
+                <input type="email" id="correo" name="correo">
+                <br>
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono">
+                <br>
+<button>enviar</button>            
+<a class="envio" href="#">enviar</a>
+</fieldset>
+        </form>
+    </section>
+</body>
+
+</html>

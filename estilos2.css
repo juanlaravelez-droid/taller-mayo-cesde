@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+table {
+    width: 80%;
+    border-collapse: collapse;
+    font-family: 'Times New Roman', Times, serif;
+    border-top-style: inset;
+    border-color: #72727283;
+    margin-left: 15px;
+    margin-block-end: 20px;
+    margin-top: 20px;
+
+}
+
+caption {
+    font-size: 14px;
+    color: #4682B4;
+}
+
+thead {
+    font-size: 14px;
+    background-color: #30659a;
+    font-weight: bold;
+    color: #fff;
+}
+
+td {
+    border: 1px solid black;
+    padding: 15px;
+}
+
+.nombre {
+    font-size: 14px;
+    background-color: #180f46bb;
+    font-weight: bold;
+    color: #ffffff;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.titulo {
+    text-align: justify;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #30659a;
+}

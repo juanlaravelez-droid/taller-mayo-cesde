@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <nav>
+        <a href="index.html">inicio</a>
+        <a href="servicios.html">servicios</a>
+        <a href="contacto.html">contacto</a>
+        <a href="tabla.html">Ritmos</a>
+    </nav>
+     <form action="#" method="post">
+    <div>
+        <label for="nombre">Nombre</label>
+        <input placeholder="Ingrese su nombre" id="nombre" type="text" name="Nombre">
+    </div>
+    <div>
+        <label for="email">Correo</label>
+        <input placeholder="usuario@dominio.com" id="email" type="email" name="email" required >
+    </div>
+    <div>
+        <label for="telefono">Telefono</label>
+        <input placeholder="Ingrese su numero de telefono" id="telefono" title ="ingrede 9 digitos" name="telefono" pattern="[0-9]{9}" type="tel" required>
+    </div>
+    <label for="fecha">fecha</label>
+    <input type="date" name="fecha" id="fecha" min="2024-01-01" max="2026-12-31">
+    <div>
+        <label for="cantidad">Cantidad</label>
+        <input placeholder="Ingrese la cantidad" id="cantidad" type="number" name="cantidad" min="1" max="50" step="5" value="10">
+    </div>
+    <div>
+        <label for="mensaje">Mensaje</label>
+        <textarea placeholder="Ingrese su mensaje" name="mensaje" id="mensaje" cols="20" rows="5"></textarea>
+    </div>
+    <button type="submit">Enviar</button>
+   <fieldset>
+    <legend>Genero</legend>
+    <input type="radio" name="genero" id="masculino" value="m">
+    <label for="masculino">Masculino</label>
+
+    <input type="radio" name="genero" id="femenino" value="f">
+    <label for="femenino">Femenino</label>
+   </fieldset>
+   <fieldset>
+<legend>Intereses</legend>
+<input type="checkbox" name="intereses" id="deportes" value="deportes">
+<label for="deportes">Deportes</label>
+
+<input type="checkbox" name="intereses" id="musica" value="musica">
+<label for="musica">Música</label>
+   </fieldset>
+<div>
+    <label for="pais">Pais</label>
+    <select name="pais" id="pais">
+        <option value="Mexico">Mexico</option>
+        <option value="colombia">Colombia</option>
+        <option value="Argentina">Argentina</option>
+    </select>
+</div>
+    </form>
+</body>
+</html>
