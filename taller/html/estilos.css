@@ -1,0 +1,210 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#inicio {
+width: 100%;
+background-color: #efa105;
+padding: 10px 20px;
+}
+#logo {
+  border-radius: 10px;
+  width: 80px;
+  height: 100px;
+}
+.beneficio {
+  text-align: center;
+  padding: 20px;
+  align-items: center;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+#beneficios {
+     background-color:#F5B027;
+     font: bold 25px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+}
+#salud {
+  background-color: #F54927;
+  display: inline-block;
+  padding-left: 20px;
+  margin-top: 10px;
+}
+#ejercicio {
+  background-color: #e4e0ffa3;
+  display: inline-block;
+  padding-left: 20px;
+  margin-top: 10px;
+}
+#fisico {
+  background-color: #e4e0ffa3;
+  display: inline-block;
+  padding-left: 20px;
+  margin-top: 10px;
+}
+#confianza {
+ background-color: #e4e0ffa3;
+
+  display: inline-block;
+  padding-left: 20px;
+  margin-top: 10px;
+}
+#social {
+  background-color: #c2baf8a3;
+  display: inline-block;
+  padding-left: 20px;
+  margin-top: 10px;
+}
+#cerebro {
+  background-color: #e4e0ffa3;
+  display: inline-block;
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+#menu {
+    width: 100%;
+    background-color: #F54927;
+}
+#menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: row;    
+    width: 100%;
+}
+
+#menu ul li {
+    flex: 1;                    
+    text-align: center;
+}
+
+#menu ul li a {
+    display: block;
+    padding: 10px 0;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    width: 100%;
+}
+
+#menu ul li a:hover {
+    background-color: #c47f00; 
+}
+#contenido {
+  border-radius: 10px;
+  background-color: #F5B027;
+  font: bold 25px;
+  padding: auto;
+  margin-top: 5px;
+}
+
+#nav {
+  font: bold 25px;
+  padding-left: 60px;
+}
+
+#main {
+display: flex;
+}
+#videoInicio {
+display: flex;
+flex-direction: row;
+gap: 30px;
+align-items: flex-start;
+padding: 20px;
+padding-right: 20px;
+}
+
+#beneficios2 {
+flex: 1;
+text-align:left;
+padding-inline: 25px;
+
+}
+#beneficios2 h2 {
+  color: #d76305;
+  font-weight: bold;
+  text-align: center;
+  padding-bottom: 15px;
+}
+fieldset {
+  border-radius: 10px;
+  background-color: #F5B027;
+  flex-direction: column;
+  border: 1px solid #F5276C;
+  padding: 2.5rem;
+  margin-top: 20px;
+}
+input{
+    border: 2px solid #f5671693;
+    border-radius: 20px;
+    padding: 12px;
+ background-color: #ecdece;
+}
+table {
+  width: 80%;
+  border-collapse: collapse;
+}
+
+h1 {
+  text-align: center;
+
+}
+
+.logo {
+
+  align-items: center;
+  width: 200px;
+  height: 200px;
+  margin: none;
+}
+
+.titrulo_tabla th {
+  background-color: #0e0e0edd;
+  color: #F54927;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+table {
+  border: 1px solid #4f4e4e;
+  padding: 2.5rem;
+}
+
+td {
+  border: 1px solid #ffffff;
+}
+
+legend {
+  font-size: 18px;
+  font-weight: bold;
+  color: rgb(255, 153, 0);
+  background-color: black;
+}
+
+h2 {
+  margin: 1;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+ color:#F54927;
+}
+
+input:focus {
+  outline: 1px solid #efa105;
+  background-color: #fbff084a;
+}
+
+li:first-child {
+  color: #000000;
+  font-weight: bold;
+}
+
+tr:nth-child(even) {
+  background-color: #3d3d3ddd;
+  color: #e0910a;
+}
